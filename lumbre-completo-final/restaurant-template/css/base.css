@@ -1,0 +1,209 @@
+/**
+ * ============================================================
+ * RESTAURANT TEMPLATE — base.css
+ * ============================================================
+ * CSS reset, global styles, typography defaults,
+ * accessibility utilities and scroll behavior.
+ * ============================================================
+ */
+
+/* ── RESET ────────────────────────────────────────────────── */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 100%;             /* 16px base */
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-normal);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+img, video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-base);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-tight);
+  color: var(--color-text);
+}
+
+p {
+  max-width: 65ch;
+}
+
+strong { font-weight: var(--weight-semibold); }
+em     { font-style: italic; }
+
+address { font-style: normal; }
+
+/* ── TYPOGRAPHY SCALE ─────────────────────────────────────── */
+
+h1 { font-size: var(--text-4xl); letter-spacing: var(--tracking-tight); }
+h2 { font-size: var(--text-3xl); letter-spacing: var(--tracking-tight); }
+h3 { font-size: var(--text-xl);  letter-spacing: var(--tracking-tight); }
+h4 { font-size: var(--text-lg);  }
+h5 { font-size: var(--text-md);  }
+h6 { font-size: var(--text-base);}
+
+/* ── GLOBAL UTILITIES ─────────────────────────────────────── */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.text-center  { text-align: center; }
+.text-left    { text-align: left; }
+.text-right   { text-align: right; }
+.text-accent  { color: var(--color-accent); }
+.text-muted   { color: var(--color-text-muted); }
+.text-invert  { color: var(--color-text-invert); }
+
+.hidden       { display: none !important; }
+.invisible    { visibility: hidden; }
+.block        { display: block; }
+
+/* ── FOCUS STYLES ─────────────────────────────────────────── */
+/* Visible focus rings for keyboard users — never remove these */
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ── SKIP LINK (Accessibility) ────────────────────────────── */
+
+.skip-link {
+  position: fixed;
+  top: var(--space-4);
+  left: var(--space-4);
+  z-index: var(--z-toast);
+  padding: var(--space-2) var(--space-5);
+  background: var(--color-accent);
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  border-radius: var(--radius);
+  transform: translateY(-120%);
+  transition: transform var(--transition-base);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+/* ── SCROLL REVEAL ────────────────────────────────────────── */
+/* Base state — JS adds .is-visible via Intersection Observer */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity var(--duration-slower) var(--ease-out),
+    transform var(--duration-slower) var(--ease-out);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger delays for grouped reveals */
+.reveal:nth-child(2) { transition-delay: 100ms; }
+.reveal:nth-child(3) { transition-delay: 200ms; }
+.reveal:nth-child(4) { transition-delay: 300ms; }
+.reveal:nth-child(5) { transition-delay: 400ms; }
+.reveal:nth-child(6) { transition-delay: 500ms; }
+
+/* Fade only (no translateY) variant */
+.reveal-fade {
+  opacity: 0;
+  transition: opacity var(--duration-slower) var(--ease-out);
+}
+.reveal-fade.is-visible {
+  opacity: 1;
+}
+
+/* ── SELECTION ────────────────────────────────────────────── */
+
+::selection {
+  background-color: var(--color-accent-light);
+  color: var(--color-text);
+}
+
+/* ── SCROLLBAR (Webkit) ───────────────────────────────────── */
+
+::-webkit-scrollbar        { width: 6px; }
+::-webkit-scrollbar-track  { background: var(--color-surface); }
+::-webkit-scrollbar-thumb  { background: var(--color-accent-light); border-radius: 3px; }
+
+/* ── PRINT ────────────────────────────────────────────────── */
+
+@media print {
+  .nav, .btn-whatsapp-float, footer { display: none; }
+  body { font-size: 12pt; color: #000; background: #fff; }
+}

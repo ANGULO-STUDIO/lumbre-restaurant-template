@@ -1,0 +1,246 @@
+{
+  "_note": "FRANÇAIS — Structure complète, prête à traduire. Remplacer les valeurs [FR: ...] par les traductions finales.",
+  "meta": {
+    "lang": "fr",
+    "dir": "ltr",
+    "pageTitle": "Lumbre | Cuisine Méditerranéenne à Madrid",
+    "pageDescription": "Restaurant de cuisine méditerranéenne artisanale à Madrid. Produits de saison, préparation soignée et une expérience gastronomique unique. Réservez votre table.",
+    "ogTitle": "Lumbre — Cuisine Méditerranéenne à Madrid",
+    "ogDescription": "Produits de saison, recettes authentiques et une expérience culinaire inoubliable. Réservez chez Lumbre."
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "menu": "Carte",
+    "gallery": "Galerie",
+    "reservations": "Réservations",
+    "testimonials": "Avis",
+    "location": "Localisation",
+    "contact": "Contact",
+    "ariaLabel": "Navigation principale",
+    "menuToggle": "Ouvrir le menu",
+    "menuClose": "Fermer le menu",
+    "langSwitcher": "Changer de langue"
+  },
+  "hero": {
+    "tagline": "Cuisine méditerranéenne · Produits de saison",
+    "title": "Une table dont on se souvient",
+    "subtitle": "Ingrédients honnêtes, préparation soignée, saveurs qui durent. Bienvenue chez Lumbre.",
+    "ctaPrimary": "Réserver une table",
+    "ctaSecondary": "Voir la carte",
+    "scrollLabel": "Défiler vers le bas"
+  },
+  "about": {
+    "sectionLabel": "Notre histoire",
+    "title": "Cuisine ancrée,\nregard contemporain",
+    "p1": "Nous sommes nés d'une passion pour la cuisine méditerranéenne authentique : celle qui sent la braise, les herbes fraîches, la mer et la montagne. Chaque plat qui arrive à votre table est le résultat d'une recherche constante des meilleurs produits de saison.",
+    "p2": "Chez Lumbre, nous croyons que bien manger est un acte culturel. C'est pourquoi nous soignons autant le plat que l'ambiance, le service et chaque détail de votre expérience.",
+    "feature1Title": "Produits locaux",
+    "feature1Desc": "Nous travaillons avec des producteurs de proximité et respectons la saisonnalité.",
+    "feature2Title": "Préparation artisanale",
+    "feature2Desc": "Cuisiné à la commande, sans raccourcis, avec technique et âme.",
+    "feature3Title": "Expérience unique",
+    "feature3Desc": "Un espace intime conçu pour que le temps s'écoule doucement.",
+    "imgAlt": "Intérieur du restaurant Lumbre, cuisine ouverte et atmosphère chaleureuse"
+  },
+  "menu": {
+    "sectionLabel": "Notre carte",
+    "title": "Ce qui sort de notre cuisine",
+    "subtitle": "Une sélection de nos plats les plus appréciés. La carte change avec les saisons.",
+    "categories": {
+      "all": "Tout",
+      "starters": "Entrées",
+      "mains": "Plats",
+      "desserts": "Desserts",
+      "drinks": "Boissons"
+    },
+    "ctaFull": "Voir la carte complète",
+    "allergenNote": "Signalez à notre équipe toute allergie ou intolérance alimentaire.",
+    "currency": "€",
+    "featuredBadge": "Spécialité maison",
+    "tabsAriaLabel": "Filtrer par catégorie"
+  },
+  "gallery": {
+    "sectionLabel": "Galerie",
+    "title": "L'espace et les plats",
+    "subtitle": "Un aperçu de ce qui vous attend.",
+    "imgAlt": "Image du restaurant Lumbre"
+  },
+  "reservations": {
+    "sectionLabel": "Réservations",
+    "title": "Vous avez une date en tête ?",
+    "subtitle": "Réservez votre table en quelques secondes. Nous confirmerons la disponibilité dès que possible.",
+    "form": {
+      "name": "Nom complet",
+      "namePlaceholder": "Votre nom",
+      "nameError": "Veuillez entrer votre nom.",
+      "phone": "Téléphone ou email",
+      "phonePlaceholder": "Pour confirmer votre réservation",
+      "phoneError": "Veuillez entrer un numéro de téléphone ou un email.",
+      "date": "Date",
+      "dateError": "Veuillez sélectionner une date.",
+      "time": "Heure",
+      "timePlaceholder": "Sélectionner une heure",
+      "timeError": "Veuillez sélectionner une heure.",
+      "guests": "Nombre de personnes",
+      "guestsPlaceholder": "Combien serez-vous ?",
+      "guestsError": "Veuillez indiquer le nombre de personnes.",
+      "comments": "Commentaires (facultatif)",
+      "commentsPlaceholder": "Allergies, occasions spéciales, préférences de table…",
+      "submit": "Envoyer la demande",
+      "submitting": "Envoi en cours…",
+      "successTitle": "Demande reçue !",
+      "successMsg": "Nous confirmerons votre réservation par téléphone ou email sous peu. À bientôt !",
+      "errorMsg": "Un problème est survenu. Veuillez réessayer ou nous contacter via WhatsApp."
+    },
+    "whatsappTitle": "Réserver par WhatsApp",
+    "whatsappDesc": "Réponse immédiate pendant les heures d'ouverture.",
+    "whatsappCta": "Ouvrir WhatsApp",
+    "orDivider": "ou si vous préférez",
+    "phoneLabel": "Appelez-nous",
+    "floatAriaLabel": "Nous contacter sur WhatsApp"
+  },
+  "testimonials": {
+    "sectionLabel": "Avis",
+    "title": "Ce que disent nos clients",
+    "subtitle": "Avis authentiques de personnes ayant vécu l'expérience Lumbre.",
+    "prevAriaLabel": "Avis précédent",
+    "nextAriaLabel": "Avis suivant",
+    "items": [
+      {
+        "id": "t1",
+        "author": "María G.",
+        "location": "Madrid",
+        "rating": 5,
+        "text": "Une expérience gastronomique exceptionnelle. Le poulpe grillé était tout simplement parfait, et l'atmosphère invite à rester des heures."
+      },
+      {
+        "id": "t2",
+        "author": "Carlos & Laura",
+        "location": "Barcelone",
+        "rating": 5,
+        "text": "Cadre intime et élégant, service irréprochable. Nous y sommes allés pour notre anniversaire et cela a dépassé toutes nos attentes."
+      },
+      {
+        "id": "t3",
+        "author": "James T.",
+        "location": "Londres",
+        "rating": 5,
+        "text": "La meilleure cuisine méditerranéenne que j'aie mangée hors d'Espagne. Je recommande vivement. Le personnel était très attentionné."
+      },
+      {
+        "id": "t4",
+        "author": "Sofía M.",
+        "location": "Séville",
+        "rating": 5,
+        "text": "Chaque plat raconte une histoire. La passion derrière la cuisine est évidente. Le dessert aux amandes et au miel était une révélation."
+      }
+    ]
+  },
+  "location": {
+    "sectionLabel": "Localisation",
+    "title": "Nous trouver",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "email": "Email",
+    "hours": "Horaires",
+    "closed": "Fermé",
+    "lunch": "Déjeuner",
+    "dinner": "Dîner",
+    "mapLinkText": "Voir sur Google Maps",
+    "mapAriaLabel": "Carte de localisation du restaurant Lumbre",
+    "getDirections": "Itinéraire",
+    "mapPlaceholder": "Carte du restaurant"
+  },
+  "footer": {
+    "tagline": "Cuisine méditerranéenne avec âme.",
+    "navTitle": "Navigation",
+    "legalTitle": "Légal",
+    "followTitle": "Suivez-nous",
+    "legal": {
+      "privacy": "Politique de confidentialité",
+      "terms": "Mentions légales",
+      "cookies": "Politique de cookies"
+    },
+    "copyright": "Tous droits réservés.",
+    "madeWith": "Conçu avec soin."
+  },
+  "accessibility": {
+    "skipToContent": "Aller au contenu principal",
+    "logoAlt": "Logo du restaurant Lumbre",
+    "externalLink": "(s'ouvre dans un nouvel onglet)"
+  },
+  "cookies": {
+    "message": "Nous utilisons des cookies propres et tiers pour améliorer votre expérience et afficher du contenu pertinent.",
+    "accept": "Accepter",
+    "reject": "Refuser",
+    "moreInfo": "En savoir plus",
+    "privacyLink": "pages/cookies.html"
+  },
+  "dishes": {
+    "s1": {
+      "name": "Burrata aux tomates de saison",
+      "desc": "Burrata crémeuse, tomates mûres du jardin, huile de basilic et fleur de sel."
+    },
+    "s2": {
+      "name": "Poulpe grillé",
+      "desc": "Poulpe galicien grillé, parmentier fumé et paprika de la Vera."
+    },
+    "s3": {
+      "name": "Pain au levain et beurre",
+      "desc": "Pain artisanal cuit chaque matin, beurre de chèvre et sel maldon."
+    },
+    "s4": {
+      "name": "Gaspacho de poivrons rôtis",
+      "desc": "Poivrons rouges rôtis, concombre, ail noir et huile d'olive vierge extra."
+    },
+    "m1": {
+      "name": "Bar en croûte de sel et légumes",
+      "desc": "Bar sauvage en croûte de sel, légumes de saison grillés et jus d'herbes."
+    },
+    "m2": {
+      "name": "Joues de bœuf braisées",
+      "desc": "Joues confites 12 heures, purée de panais et réduction de vin rouge."
+    },
+    "m3": {
+      "name": "Risotto aux champignons et truffe",
+      "desc": "Riz carnaroli, champignons de saison, parmesan et huile de truffe noire."
+    },
+    "m4": {
+      "name": "Côte de bœuf à la braise",
+      "desc": "Côte de bœuf maturée 40 jours, braise de chêne et chimichurri d'herbes fraîches."
+    },
+    "d1": {
+      "name": "Tarte aux amandes et miel",
+      "desc": "Amandes marcona torréfiées, miel de romarin et glace au yaourt grec."
+    },
+    "d2": {
+      "name": "Fondant au chocolat",
+      "desc": "Fondant 72% cacao, cœur coulant et glace à la vanille de Madagascar."
+    },
+    "d3": {
+      "name": "Crème brûlée au safran",
+      "desc": "Crème traditionnelle infusée au safran de La Mancha et caramel croustillant."
+    },
+    "d4": {
+      "name": "Tiramisù au café de spécialité",
+      "desc": "Biscuit imbibé de café d'origine unique, mascarpone léger et cacao pur."
+    },
+    "b1": {
+      "name": "Eau minérale",
+      "desc": "Plate ou gazeuse, 50 cl."
+    },
+    "b2": {
+      "name": "Vin de la maison",
+      "desc": "Sélection du sommelier : rouge, blanc ou rosé. Bouteille 75 cl."
+    },
+    "b3": {
+      "name": "Jus frais",
+      "desc": "Orange, carotte ou betterave. Pressés à la commande."
+    },
+    "b4": {
+      "name": "Verre de vin naturel",
+      "desc": "Sélection de vins naturels et biodynamiques de petits producteurs."
+    }
+  }
+}

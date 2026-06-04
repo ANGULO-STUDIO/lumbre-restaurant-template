@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "lang": "en",
+    "dir": "ltr",
+    "pageTitle": "Lumbre | Mediterranean Cuisine in Madrid",
+    "pageDescription": "Artisan Mediterranean restaurant in Madrid. Seasonal produce, careful preparation and a unique dining experience. Book your table.",
+    "ogTitle": "Lumbre — Mediterranean Cuisine in Madrid",
+    "ogDescription": "Seasonal produce, rooted recipes and a dining experience that stays with you. Book at Lumbre."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "menu": "Menu",
+    "gallery": "Gallery",
+    "reservations": "Reservations",
+    "testimonials": "Reviews",
+    "location": "Location",
+    "contact": "Contact",
+    "ariaLabel": "Main navigation",
+    "menuToggle": "Open menu",
+    "menuClose": "Close menu",
+    "langSwitcher": "Change language"
+  },
+  "hero": {
+    "tagline": "Mediterranean cuisine · Seasonal produce",
+    "title": "A table to remember",
+    "subtitle": "Honest ingredients, careful preparation, flavours that linger. Welcome to Lumbre.",
+    "ctaPrimary": "Book a table",
+    "ctaSecondary": "View menu",
+    "scrollLabel": "Scroll down"
+  },
+  "about": {
+    "sectionLabel": "Our story",
+    "title": "Rooted cuisine,\ncontemporary vision",
+    "p1": "We were born from a passion for honest Mediterranean cooking: the kind that smells of embers, fresh herbs, sea and mountains. Every dish that reaches your table is the result of a constant search for the finest seasonal produce and the dedication to prepare it with care and respect.",
+    "p2": "At Lumbre we believe that eating well is an act of culture. That's why we pay as much attention to the dish as we do to the atmosphere, the service and every detail of your experience.",
+    "feature1Title": "Local produce",
+    "feature1Desc": "We work with local producers and respect seasonal availability.",
+    "feature2Title": "Artisan preparation",
+    "feature2Desc": "Cooked to order, without shortcuts, with skill and soul.",
+    "feature3Title": "Unique experience",
+    "feature3Desc": "An intimate space designed to make time slow down.",
+    "imgAlt": "Interior of Lumbre restaurant, open kitchen and warm atmosphere"
+  },
+  "menu": {
+    "sectionLabel": "Our menu",
+    "title": "What comes out of our kitchen",
+    "subtitle": "A selection of our most beloved dishes. The menu changes with the seasons.",
+    "categories": {
+      "all": "All",
+      "starters": "Starters",
+      "mains": "Mains",
+      "desserts": "Desserts",
+      "drinks": "Drinks"
+    },
+    "ctaFull": "View full menu",
+    "allergenNote": "Please let our team know about any allergies or dietary requirements.",
+    "currency": "€",
+    "featuredBadge": "House favourite",
+    "tabsAriaLabel": "Filter by category"
+  },
+  "gallery": {
+    "sectionLabel": "Gallery",
+    "title": "The space and the dishes",
+    "subtitle": "A look at what awaits you.",
+    "imgAlt": "Image from Lumbre restaurant"
+  },
+  "reservations": {
+    "sectionLabel": "Reservations",
+    "title": "Have a date in mind?",
+    "subtitle": "Book your table in seconds. We'll confirm availability as soon as possible.",
+    "form": {
+      "name": "Full name",
+      "namePlaceholder": "Your name",
+      "nameError": "Please enter your name.",
+      "phone": "Phone or email",
+      "phonePlaceholder": "To confirm your booking",
+      "phoneError": "Please enter a phone number or email.",
+      "date": "Date",
+      "dateError": "Please select a date.",
+      "time": "Time",
+      "timePlaceholder": "Select a time",
+      "timeError": "Please select a time.",
+      "guests": "Number of guests",
+      "guestsPlaceholder": "How many will you be?",
+      "guestsError": "Please enter the number of guests.",
+      "comments": "Comments (optional)",
+      "commentsPlaceholder": "Allergies, special occasions, table preferences…",
+      "submit": "Send request",
+      "submitting": "Sending…",
+      "successTitle": "Request received!",
+      "successMsg": "We'll confirm your reservation by phone or email shortly. See you soon!",
+      "errorMsg": "Something went wrong. Please try again or contact us via WhatsApp."
+    },
+    "whatsappTitle": "Book via WhatsApp",
+    "whatsappDesc": "Immediate response during opening hours.",
+    "whatsappCta": "Open WhatsApp",
+    "orDivider": "or if you prefer",
+    "phoneLabel": "Call us",
+    "floatAriaLabel": "Contact us on WhatsApp"
+  },
+  "testimonials": {
+    "sectionLabel": "Reviews",
+    "title": "What our guests say",
+    "subtitle": "Real opinions from people who have experienced Lumbre.",
+    "prevAriaLabel": "Previous review",
+    "nextAriaLabel": "Next review",
+    "items": [
+      {
+        "id": "t1",
+        "author": "María G.",
+        "location": "Madrid",
+        "rating": 5,
+        "text": "An exceptional dining experience. The grilled octopus was simply perfect, and the atmosphere invites you to linger for hours."
+      },
+      {
+        "id": "t2",
+        "author": "Carlos & Laura",
+        "location": "Barcelona",
+        "rating": 5,
+        "text": "Intimate and elegant setting, impeccable service. We went to celebrate our anniversary and it exceeded all expectations. We'll definitely be back."
+      },
+      {
+        "id": "t3",
+        "author": "James T.",
+        "location": "London",
+        "rating": 5,
+        "text": "The best Mediterranean food I've had outside of Spain. Highly recommend. Staff was incredibly attentive and the wine pairing was spot on."
+      },
+      {
+        "id": "t4",
+        "author": "Sofía M.",
+        "location": "Sevilla",
+        "rating": 5,
+        "text": "Each dish tells a story. The passion behind the cooking is evident. The almond and honey dessert was a revelation."
+      }
+    ]
+  },
+  "location": {
+    "sectionLabel": "Location",
+    "title": "Find us",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Opening hours",
+    "closed": "Closed",
+    "lunch": "Lunch",
+    "dinner": "Dinner",
+    "mapLinkText": "View on Google Maps",
+    "mapAriaLabel": "Map showing Lumbre restaurant location",
+    "getDirections": "Get directions",
+    "mapPlaceholder": "Restaurant map"
+  },
+  "footer": {
+    "tagline": "Mediterranean cuisine with soul.",
+    "navTitle": "Navigation",
+    "legalTitle": "Legal",
+    "followTitle": "Follow us",
+    "legal": {
+      "privacy": "Privacy policy",
+      "terms": "Legal notice",
+      "cookies": "Cookie policy"
+    },
+    "copyright": "All rights reserved.",
+    "madeWith": "Designed with care."
+  },
+  "accessibility": {
+    "skipToContent": "Skip to main content",
+    "logoAlt": "Lumbre restaurant logo",
+    "externalLink": "(opens in new tab)"
+  },
+  "cookies": {
+    "message": "We use our own and third-party cookies to improve your experience and show relevant content.",
+    "accept": "Accept",
+    "reject": "Reject",
+    "moreInfo": "More info",
+    "privacyLink": "pages/cookies.html"
+  },
+  "dishes": {
+    "s1": {
+      "name": "Burrata with seasonal tomatoes",
+      "desc": "Creamy burrata, ripe garden tomatoes, basil oil and fleur de sel."
+    },
+    "s2": {
+      "name": "Grilled octopus",
+      "desc": "Galician octopus, smoked parmentier and Vera paprika."
+    },
+    "s3": {
+      "name": "Sourdough bread with butter",
+      "desc": "Artisan bread baked every morning, goat's butter and maldon salt."
+    },
+    "s4": {
+      "name": "Roasted pepper gazpacho",
+      "desc": "Roasted red peppers, cucumber, black garlic and extra virgin olive oil."
+    },
+    "m1": {
+      "name": "Salt-crusted sea bass with vegetables",
+      "desc": "Wild sea bass in salt crust, grilled seasonal vegetables and herb jus."
+    },
+    "m2": {
+      "name": "Braised beef cheeks",
+      "desc": "Beef cheeks slow-cooked for 12 hours, parsnip purée and red wine reduction."
+    },
+    "m3": {
+      "name": "Wild mushroom and truffle risotto",
+      "desc": "Carnaroli rice, seasonal mushrooms, Parmigiano Reggiano and black truffle oil."
+    },
+    "m4": {
+      "name": "Grilled côte de boeuf",
+      "desc": "40-day aged beef rib, oak-fired grill, fresh herb chimichurri."
+    },
+    "d1": {
+      "name": "Almond and honey tart",
+      "desc": "Toasted marcona almonds, rosemary honey and Greek yoghurt ice cream."
+    },
+    "d2": {
+      "name": "Chocolate fondant",
+      "desc": "72% chocolate fondant, liquid centre and Madagascar vanilla ice cream."
+    },
+    "d3": {
+      "name": "Saffron crème brûlée",
+      "desc": "Traditional custard infused with La Mancha saffron and crispy caramel."
+    },
+    "d4": {
+      "name": "Specialty coffee tiramisù",
+      "desc": "Sponge soaked in single-origin coffee, light mascarpone and pure cocoa."
+    },
+    "b1": {
+      "name": "Mineral water",
+      "desc": "Still or sparkling, 50 cl."
+    },
+    "b2": {
+      "name": "House wine",
+      "desc": "Sommelier's selection: red, white or rosé. 75 cl bottle."
+    },
+    "b3": {
+      "name": "Fresh juices",
+      "desc": "Orange, carrot or beetroot. Freshly pressed to order."
+    },
+    "b4": {
+      "name": "Natural wine by the glass",
+      "desc": "Selection of natural and biodynamic wines from small producers."
+    }
+  }
+}
